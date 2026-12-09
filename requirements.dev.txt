@@ -59,7 +59,7 @@ python-discovery==1.6.4
     # via virtualenv
 pyyaml==6.0.3
     # via pre-commit
-toml==0.10.2
+tomli-w==1.2.0
     # via -r requirements.dev.in
 tomlkit==0.15.2
     # via hatchling

@@ -1,19 +1,35 @@
 [build-system]
-requires = [ "hatchling",]
+requires = [
+    "hatchling",
+]
 build-backend = "hatchling.build"
 
 [project]
 name = "audiobook-tags"
-dynamic = [ "version",]
+dynamic = [
+    "version",
+]
 description = "Fix mp3 tags to use in iTunes/iPhone audiobooks."
-keywords = [ "mp3", "tags", "audiobook", "itunes", "iphone",]
-classifiers = [ "Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent",]
+keywords = [
+    "mp3",
+    "tags",
+    "audiobook",
+    "itunes",
+    "iphone",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
 readme = "README.md"
 requires-python = ">=3.8"
-dependencies = [ "eyed3",]
-[[project.authors]]
-name = "Andrey Sorokin"
-email = "andrey@sorokin.engineer"
+dependencies = [
+    "eyed3",
+]
+authors = [
+    { name = "Andrey Sorokin", email = "andrey@sorokin.engineer" },
+]
 
 [project.license]
 file = "LICENSE.txt"
@@ -28,15 +44,23 @@ audiobook = "audiobook_tags.main:main"
 [tool.setuptools]
 packages = "find:"
 
-[tool.pyrefly]
-project-includes = [ "**/*.py*", "**/*.ipynb",]
-search-path = [ "src",]
-
 [tool.setuptools.package-dir]
 "" = "src"
 
 [tool.setuptools.manifest]
-include = [ "README.md", "LICENSE.txt",]
+include = [
+    "README.md",
+    "LICENSE.txt",
+]
+
+[tool.pyrefly]
+project-includes = [
+    "**/*.py*",
+    "**/*.ipynb",
+]
+search-path = [
+    "src",
+]
 
 [tool.hatch.version]
 path = "src/audiobook_tags/__about__.py"
