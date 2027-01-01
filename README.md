@@ -4,10 +4,10 @@
 
 | Name                                 |    Stmts |     Miss |   Cover |   Missing |
 |------------------------------------- | -------: | -------: | ------: | --------: |
-| src/audiobook\_tags/\_\_about\_\_.py |        1 |        1 |      0% |         1 |
+| src/audiobook\_tags/\_\_about\_\_.py |       38 |        0 |    100% |           |
 | src/audiobook\_tags/main.py          |       33 |        1 |     97% |       113 |
 | src/audiobook\_tags/tags.py          |      118 |       11 |     91% |43-45, 53-55, 92, 168, 173, 188-189 |
-| **TOTAL**                            |  **152** |   **13** | **91%** |           |
+| **TOTAL**                            |  **189** |   **12** | **94%** |           |
 
 
 ## Setup coverage badge
