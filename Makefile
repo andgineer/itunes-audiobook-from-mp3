@@ -1,22 +1,20 @@
 #!make
-VERSION := $(shell grep '__version__' src/audiobook_tags/__about__.py | cut -d '"' -f2)
-export VERSION
 
 .HELP: version ## Show the current version
 version:
-	echo ${VERSION}
+	@python -c "from audiobook_tags.__about__ import __version__; print(__version__)"
 
-.HELP: ver-bug ## Bump the version for a bug
+.HELP: ver-bug ## Release the current commit as the next patch version (DRY_RUN=1 only previews)
 ver-bug:
-	bash ./scripts/verup.sh bug
+	python scripts/release.py bug $(if $(DRY_RUN),--dry-run)
 
-.HELP: ver-feature ## Bump the version for a feature
+.HELP: ver-feature ## Release the current commit as the next minor version (DRY_RUN=1 only previews)
 ver-feature:
-	bash ./scripts/verup.sh feature
+	python scripts/release.py feature $(if $(DRY_RUN),--dry-run)
 
-.HELP: ver-release ## Bump the version for a release
+.HELP: ver-release ## Release the current commit as the next major version (DRY_RUN=1 only previews)
 ver-release:
-	bash ./scripts/verup.sh release
+	python scripts/release.py release $(if $(DRY_RUN),--dry-run)
 
 .HELP: reqs  ## Upgrade requirements including pre-commit
 reqs:
